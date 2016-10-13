@@ -1,0 +1,4 @@
+- ActiveMQ
+- OpenMQ
+- QPID C++ and QPID Java
+- RabbitMQ
